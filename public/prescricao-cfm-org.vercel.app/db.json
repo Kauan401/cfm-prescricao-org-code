@@ -932,7 +932,7 @@
     
     {
         "chave": "CFM-CA-GFKN273Y3",
-      "data": "26/11/2026",
+      "data": "07/12/2026",
 
       "paciente": {
         "nome": "Eduarda Roberta Teles",
@@ -943,8 +943,8 @@
       },
 
       "medico": {
-        "nome": "Dra. Vanessa De Souza Martins",
-        "crm": "27608/SC",
+        "nome": "Dr. Cesar Manfroi",
+        "crm": "27595/SC",
         "especialidade": "MEDICINA DA FAMÍLIA E COMUNIDADE",
         "assinaturaDigital": "Assinado digitalmente"
       },
@@ -952,8 +952,8 @@
       "atestato": {
         "unidade": "UPA24h - BELA VISTA",
       "diasAfastamento": 1,
-    "inicioAfastamento": "26/11/2026",
-      "fimAfastamento": "26/11/2026",
+    "inicioAfastamento": "07/12/2026",
+      "fimAfastamento": "07/12/2026",
         "status": "válido"
     
         }
