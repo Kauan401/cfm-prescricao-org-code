@@ -955,6 +955,34 @@
     "inicioAfastamento": "07/12/2026",
       "fimAfastamento": "07/12/2026",
         "status": "válido"
+        }
+    },
+    
+    {
+        "chave": "CFM-AH-09G337SD",
+      "data": "18/12/2026",
+
+      "paciente": {
+        "nome": "Karen Vitória Garcia de Oliveira",
+        "cpf": "706.004.742-59",
+        "dataNascimento": "16/01/2006",
+        "cid": "B34",
+        "observacoes": "Virose."
+      },
+
+      "medico": {
+        "nome": "Dra. Denisey Varas",
+        "crm": "33668/SC",
+        "especialidade": "Medicina da família e comunidade.",
+        "assinaturaDigital": "Assinado digitalmente"
+      },
+
+      "atestato": {
+        "unidade": "UPA 24h Bela Vista",
+      "diasAfastamento": 2,
+    "inicioAfastamento": "18/12/2026",
+      "fimAfastamento": "19/12/2026",
+        "status": "válido"
     
         }
     }
