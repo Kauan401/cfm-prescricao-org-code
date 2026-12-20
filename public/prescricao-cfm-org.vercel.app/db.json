@@ -983,6 +983,30 @@
     "inicioAfastamento": "18/12/2026",
       "fimAfastamento": "19/12/2026",
         "status": "válido"
+            },
+      
+    {
+      "chave": "CFM-NP-35J7V846F",
+      "data": "19/12/2026",
+      "paciente": {
+        "nome": "MÁRCIA NAVES DA SILVA",
+        "cpf": "856.066.851-91",
+        "dataNascimento": "18/11/1977",
+        "cid": "F41.2",
+        "observacoes": "Ansiedade."
+      },
+      "medico": {
+        "nome": "Dr. Thiago de Carvalho Barros",
+        "crm": "CRM-GO 14146",
+        "especialidade": "Psiquiatra.",
+        "assinaturaDigital": "Assinado digitalmente"
+      },
+      "atestato": {
+        "unidade": "UNIMED - CALDAS NOVAS",
+        "diasAfastamento": 2,
+        "inicioAfastamento": "19/12/2026",
+        "fimAfastamento": "19/12/2026",
+        "status": "válido"
     
         }
     }
