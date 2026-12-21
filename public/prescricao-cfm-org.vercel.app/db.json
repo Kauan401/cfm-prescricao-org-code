@@ -987,7 +987,7 @@
     },
     
     {
-      "chave": "CFM-NP-35J7V846F",
+      "chave": "CFM-AH-23K1B441J",
       "data": "19/12/2026",
       "paciente": {
         "nome": "MÁRCIA NAVES DA SILVA",
@@ -1004,9 +1004,9 @@
       },
       "atestato": {
         "unidade": "UNIMED - CALDAS NOVAS",
-        "diasAfastamento": 2,
+        "diasAfastamento": 3,
         "inicioAfastamento": "19/12/2026",
-        "fimAfastamento": "20/12/2026",
+        "fimAfastamento": "21/12/2026",
         "status": "válido"
     
         }
