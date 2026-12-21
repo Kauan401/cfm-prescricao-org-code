@@ -126,7 +126,7 @@
     },
 
     {
-      "chave": "CFM-FA-14K3W251G",
+      "chave": "CFM-GV-08H1Z342F",
       "data": "18/12/2026",
       "paciente": {
         "nome": "LARA PABLINY ALMEIDA SILVA",
@@ -143,9 +143,9 @@
       },
       "atestato": {
         "unidade": "UNIMED - CALDAS NOVAS",
-        "diasAfastamento": 3,
+        "diasAfastamento": 4,
         "inicioAfastamento": "18/12/2026",
-        "fimAfastamento": "20/12/2026",
+        "fimAfastamento": "21/12/2026",
         "status": "válido"
       }
     },
