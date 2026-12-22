@@ -1008,6 +1008,34 @@
         "inicioAfastamento": "19/12/2026",
         "fimAfastamento": "21/12/2026",
         "status": "válido"
+        }
+    },
+    
+    {
+        "chave": "CFM-HF-14H567JK",
+      "data": "20/12/2026",
+
+      "paciente": {
+        "nome": "JULIANA LETÍCIA DE SOUZA SANTOS NASCIMENTO",
+        "cpf": "199.702.397-08",
+        "dataNascimento": "04/09/2002",
+        "cid": "A09",
+        "observacoes": "GASTROENTERITE."
+      },
+
+      "medico": {
+        "nome": "Dr. Filippe Cometti",
+        "crm": "14818/ES",
+        "especialidade": "Medicina da família e comunidade.",
+        "assinaturaDigital": "Assinado digitalmente"
+      },
+
+      "atestato": {
+        "unidade": "PRONTO ATENDIMENTO DA GLÓRIA - UPA",
+      "diasAfastamento": 1,
+    "inicioAfastamento": "20/12/2026",
+      "fimAfastamento": "20/12/2026",
+        "status": "válido"
     
         }
     }
